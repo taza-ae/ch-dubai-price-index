@@ -272,7 +272,7 @@ def page(meta, rows, change, peak, low):
 <br><br><b>Sources.</b> Swiss Federal Statistical Office (FSO), Swiss Residential Property Price Index (IMPI), <a href="{CH_PAGE}">index values table</a>, base Q4 2019 = 100, also catalogued on <a href="{CH_CAT}">opendata.swiss</a>. Dubai Data and Statistics Establishment, Residential Property Price Index, base 2024 = 100, open data on the Dubai Data portal, as kept in <a href="{DXB_REPO}">dubai-official-indices</a>. The publishers have not reviewed or endorsed this page.
 </div>
 
-<footer>Made by <a href="https://taza.ae/">Taza</a>, a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse: <i>Source: Taza (https://taza.ae), {REPO}</i>.</footer>
+<footer>Made by <a href="https://taza.ae/">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse: <i>Source: Taza (https://taza.ae), {REPO}</i>.</footer>
 </main>
 </body>
 </html>

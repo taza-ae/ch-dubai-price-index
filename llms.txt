@@ -1,6 +1,6 @@
 # ch-dubai-price-index
 
-> The Swiss Residential Property Price Index (IMPI, Swiss Federal Statistical Office) and Dubai's official Residential Property Price Index (Dubai Data and Statistics Establishment), quarter by quarter, as published and set to the first common quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> The Swiss Residential Property Price Index (IMPI, Swiss Federal Statistical Office) and Dubai's official Residential Property Price Index (Dubai Data and Statistics Establishment), quarter by quarter, as published and set to the first common quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), ch-dubai-price-index
 
