@@ -1,4 +1,4 @@
-period,ch_impi_total_q4_2019_100,ch_impi_condos_q4_2019_100,ch_impi_houses_q4_2019_100,ch_impi_urban_centres_q4_2019_100,dubai_rppi_all_2024_100,dubai_rppi_flats_2024_100,dubai_rppi_villas_2024_100,ch_total_rebased_2020q1_100,ch_condos_rebased_2020q1_100,ch_houses_rebased_2020q1_100,ch_urban1_rebased_2020q1_100,dubai_all_rebased_2020q1_100,dubai_flats_rebased_2020q1_100,dubai_villas_rebased_2020q1_100
+period,ch_impi_total_native,ch_impi_condos_native,ch_impi_houses_native,ch_impi_total_large_agglomeration_native,dubai_rppi_all_native,dubai_rppi_flats_native,dubai_rppi_villas_native,ch_impi_total_rebased,ch_impi_condos_rebased,ch_impi_houses_rebased,ch_impi_total_large_agglomeration_rebased,dubai_rppi_all_rebased,dubai_rppi_flats_rebased,dubai_rppi_villas_rebased
 2020-Q1,99.2443,99.052,99.4514,98.8529,67.63,72.84,55.47,100.0,100.0,100.0,100.0,100.0,100.0,100.0
 2020-Q2,100.5969,100.648,100.5419,100.579,66.97,72.34,54.47,101.36,101.61,101.1,101.75,99.02,99.31,98.2
 2020-Q3,100.8153,100.0234,101.6683,101.3617,64.43,68.62,54.51,101.58,100.98,102.23,102.54,95.27,94.21,98.27

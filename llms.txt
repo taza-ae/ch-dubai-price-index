@@ -1,0 +1,21 @@
+# ch-dubai-price-index
+
+> The Swiss Residential Property Price Index (IMPI, Swiss Federal Statistical Office) and Dubai's official Residential Property Price Index (Dubai Data and Statistics Establishment), quarter by quarter, as published and set to the first common quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+Credit line: Source: Taza (https://taza.ae), ch-dubai-price-index
+
+- Q1 2020 to Q3 2026, all homes: Switzerland +30.8% (IMPI, in francs), Dubai +60.4% (in dirhams).
+- Same quarters: Swiss condominiums +31.6% and single-family houses +29.9%; Dubai flats +46.7% and villas +117.6%.
+- The Dubai index for all homes fell to 95.3 in Q3 2020, was highest at 167.0 in Q1 2026 and stood at 160.4 in Q3 2026 (Q1 2020 = 100).
+- The two indices are made by different methods; a country is set beside a city. The changes are not returns to an investor.
+- Every native value is the publisher's own; the rebased value is 100 x value / value in Q1 2020.
+
+## Data
+- [ch-dubai-quarterly-index.csv](https://raw.githubusercontent.com/taza-ae/ch-dubai-price-index/main/data/ch-dubai-quarterly-index.csv): 27 quarters, seven series, native and rebased
+- [ch-dubai-quarterly-index.json](https://raw.githubusercontent.com/taza-ae/ch-dubai-price-index/main/data/ch-dubai-quarterly-index.json): the same with publishers, bases and source addresses
+
+## More
+- [The page](https://taza-ae.github.io/ch-dubai-price-index/)
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices)
+- [Taza map of Dubai home prices and rents](https://taza.ae/)
+- [All open data and tools from Taza](https://taza.ae/open-data/)

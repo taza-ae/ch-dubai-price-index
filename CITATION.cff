@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), ch-dubai-price-index. Official figures: Swiss Federal Statistical Office (FSO), Dubai Data and Statistics Establishment. If you use this in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Home prices in Switzerland and Dubai: two official indices on one base"
+abstract: >-
+  The Swiss Residential Property Price Index (IMPI) of the Federal Statistical Office and the Residential Property
+  Price Index of the Dubai Data and Statistics Establishment, quarter by quarter, as published and set to the same
+  starting quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/ch-dubai-price-index"
+license: CC-BY-4.0
+keywords:
+  - Switzerland
+  - Dubai
+  - house price index
+  - IMPI
+  - residential property
+  - Federal Statistical Office
+  - Dubai Data and Statistics Establishment
+  - real estate
+  - open data
