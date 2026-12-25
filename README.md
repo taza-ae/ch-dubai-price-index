@@ -4,6 +4,8 @@
 
 # Home prices in Switzerland and Dubai: two official indices on one base
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637051.svg)](https://doi.org/10.5281/zenodo.25637051)
+
 The Swiss Residential Property Price Index (IMPI) of the Federal Statistical Office and the Residential Property
 Price Index of the Dubai Data and Statistics Establishment, quarter by quarter, as published and set to the same
 starting quarter.
@@ -29,6 +31,8 @@ Q1 2026 and stood at 160.4 in Q3 2026 (Q1 2020 = 100).
 | Dubai, all homes | 2024 = 100 | 67.63 | 108.45 | +60.4% |
 | Dubai, flats | 2024 = 100 | 72.84 | 106.83 | +46.7% |
 | Dubai, villas | 2024 = 100 | 55.47 | 120.69 | +117.6% |
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637051)
 
 ## What is in the files
 
@@ -92,6 +96,19 @@ All 27 quarters of the seven series and the six changes above were recomputed fr
 Apps, websites, AI products and articles that use these files: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), ch-dubai-price-index
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637051
+
+```bibtex
+@misc{taza_ch_dubai_price_index,
+  author       = {{Taza}},
+  title        = {Home prices in Switzerland and Dubai: two official indices on one base},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/ch-dubai-price-index}},
+  doi          = {10.5281/zenodo.25637051},
+  note         = {Source: Taza (https://taza.ae), ch-dubai-price-index}
+}
+```
 
 Where index values are shown, also name their publisher: *Swiss Federal Statistical Office (FSO)* for the IMPI,
 *Dubai Data and Statistics Establishment* for the Dubai index. Nothing else is asked beyond the licences.

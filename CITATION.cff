@@ -14,6 +14,7 @@ version: "1.0.0"
 date-released: "2026-12-25"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/ch-dubai-price-index"
+doi: "10.5281/zenodo.25637051"
 license: CC-BY-4.0
 keywords:
   - Switzerland
