@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Switzerland (BFS IMPI) vs. Dubai (DDSE RPPI) Residential Property Price Index (2020–2026)</title>
+  <meta name="description" content="Open quarterly comparison of the Swiss Residential Property Price Index (BFS IMPI via opendata.swiss) and Dubai Residential Property Price Index (DDSE/DLD via Taza Open Data), 2020-Q1 to 2026-Q3.">
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --ch:#dc2626; --ae:#0f172a; --accent:#1d4ed8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:1040px; margin:0 auto; padding:28px 20px 56px; }
+    header { margin-bottom:24px; }
+    .eyebrow { font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent); font-weight:700; }
+    h1 { margin:6px 0 10px; font-size:clamp(1.5rem,3vw,2.15rem); line-height:1.2; }
+    .lead { color:var(--muted); max-width:78ch; margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:22px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .card .k { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+    .card .v { font-size:1.65rem; font-weight:700; margin:4px 0 2px; }
+    .card .s { font-size:13px; color:var(--muted); }
+    .ch { color:var(--ch); }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin:18px 0; }
+    .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+    .dot { display:inline-block; width:12px; height:3px; vertical-align:middle; margin-right:6px; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:right; font-variant-numeric:tabular-nums; }
+    th:first-child, td:first-child { text-align:left; font-weight:600; }
+    thead th { background:#f1f5f9; position:sticky; top:0; }
+    .table-wrap { overflow-x:auto; max-height:460px; overflow-y:auto; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .note { font-size:13px; color:var(--muted); }
+    footer { margin-top:28px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Open Official Data Benchmark · opendata.swiss + Taza Open Data</div>
+    <h1>Switzerland (BFS IMPI) vs. Dubai (DDSE RPPI) Residential Property Price Indices</h1>
+    <p class="lead">Transparent quarterly comparison across 27 overlapping quarters (<strong>2020-Q1 to 2026-Q3</strong>) combining the official Swiss Residential Property Price Index (<a href="https://opendata.swiss/en/dataset/schweizerischer-wohnimmobilienpreisindex-impi">BFS IMPI on opendata.swiss</a>) with Dubai's official Residential Property Price Index compiled in <a href="https://taza.ae/open-data/">Taza Open Data</a> (<a href="https://github.com/taza-ae/dubai-official-indices">dubai-official-indices</a>).</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <div class="k">Switzerland IMPI (Total)</div>
+      <div class="v ch">+30.8%</div>
+      <div class="s">2020-Q1 → 2026-Q3 (CHF nominal; 99.24 → 129.82 on Q4 2019=100)</div>
+    </div>
+    <div class="card">
+      <div class="k">Dubai DDSE RPPI (General)</div>
+      <div class="v">+60.4%</div>
+      <div class="s">2020-Q1 → 2026-Q3 (AED nominal; peak 167.0 in 2026-Q1)</div>
+    </div>
+    <div class="card">
+      <div class="k">Condos vs. Flats</div>
+      <div class="v">+31.6% / +46.7%</div>
+      <div class="s">Swiss EGW vs. Dubai Flats (2020-Q1 = 100)</div>
+    </div>
+    <div class="card">
+      <div class="k">Houses vs. Villas</div>
+      <div class="v">+29.9% / +117.6%</div>
+      <div class="s">Swiss EFH vs. Dubai Villas (2020-Q1 = 100)</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 10px;font-size:1.15rem;">Quarterly Trajectory (Rebased to 2020-Q1 = 100)</h2>
+    <svg viewBox="0 0 920 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Switzerland IMPI vs Dubai RPPI quarterly residential property price index 2020-Q1 to 2026-Q3 (rebased 2020-Q1 = 100)">
+  <rect width="920" height="400" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <line x1="64" y1="346.0" x2="890" y2="346.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="350.0" text-anchor="end" font-size="11" fill="#475569">80</text><line x1="64" y1="301.1" x2="890" y2="301.1" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><text x="54" y="305.1" text-anchor="end" font-size="11" fill="#475569">100</text><line x1="64" y1="256.3" x2="890" y2="256.3" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="260.3" text-anchor="end" font-size="11" fill="#475569">120</text><line x1="64" y1="211.4" x2="890" y2="211.4" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="215.4" text-anchor="end" font-size="11" fill="#475569">140</text><line x1="64" y1="166.6" x2="890" y2="166.6" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="170.6" text-anchor="end" font-size="11" fill="#475569">160</text><line x1="64" y1="121.7" x2="890" y2="121.7" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="125.7" text-anchor="end" font-size="11" fill="#475569">180</text><line x1="64" y1="76.9" x2="890" y2="76.9" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="80.9" text-anchor="end" font-size="11" fill="#475569">200</text><line x1="64" y1="32.0" x2="890" y2="32.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="36.0" text-anchor="end" font-size="11" fill="#475569">220</text>
+  <line x1="64.0" y1="346" x2="64.0" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="64.0" y="366" text-anchor="middle" font-size="11" fill="#475569">2020-Q1</text><line x1="191.1" y1="346" x2="191.1" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="191.1" y="366" text-anchor="middle" font-size="11" fill="#475569">2021-Q1</text><line x1="318.2" y1="346" x2="318.2" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="318.2" y="366" text-anchor="middle" font-size="11" fill="#475569">2022-Q1</text><line x1="445.2" y1="346" x2="445.2" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="445.2" y="366" text-anchor="middle" font-size="11" fill="#475569">2023-Q1</text><line x1="572.3" y1="346" x2="572.3" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="572.3" y="366" text-anchor="middle" font-size="11" fill="#475569">2024-Q1</text><line x1="699.4" y1="346" x2="699.4" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="699.4" y="366" text-anchor="middle" font-size="11" fill="#475569">2025-Q1</text><line x1="826.5" y1="346" x2="826.5" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="826.5" y="366" text-anchor="middle" font-size="11" fill="#475569">2026-Q1</text><line x1="890.0" y1="346" x2="890.0" y2="351" stroke="#94a3b8" stroke-width="1"/><text x="890.0" y="366" text-anchor="middle" font-size="11" fill="#475569">2026-Q3</text>
+  <polyline fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="4 3" points="64.0,301.1 95.8,302.7 127.5,314.1 159.3,313.4 191.1,311.4 222.8,312.1 254.6,293.0 286.4,289.4 318.2,281.8 349.9,277.4 381.7,266.8 413.5,256.4 445.2,246.4 477.0,242.0 508.8,234.3 540.5,237.0 572.3,224.4 604.1,222.7 635.8,213.9 667.6,209.1 699.4,200.5 731.2,197.3 762.9,193.7 794.7,188.9 826.5,180.6 858.2,191.8 890.0,196.5"/>
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 3" points="64.0,301.1 95.8,305.2 127.5,305.0 159.3,298.0 191.1,288.9 222.8,270.0 254.6,249.3 286.4,234.7 318.2,236.7 349.9,225.9 381.7,216.0 413.5,210.6 445.2,196.5 477.0,179.6 508.8,165.9 540.5,156.7 572.3,138.4 604.1,136.9 635.8,109.2 667.6,99.8 699.4,86.0 731.2,65.7 762.9,76.5 794.7,41.5 826.5,39.0 858.2,47.9 890.0,37.4"/>
+  <polyline fill="none" stroke="#0f172a" stroke-width="3" points="64.0,301.1 95.8,303.3 127.5,311.8 159.3,309.4 191.1,305.6 222.8,301.1 254.6,281.6 286.4,275.2 318.2,270.1 349.9,264.0 381.7,253.5 413.5,244.5 445.2,233.4 477.0,225.8 508.8,216.5 540.5,216.1 572.3,202.0 604.1,200.2 635.8,189.3 667.6,183.7 699.4,174.2 731.2,169.3 762.9,166.9 794.7,158.9 826.5,150.8 858.2,162.3 890.0,165.8"/>
+  <polyline fill="none" stroke="#fca5a5" stroke-width="1.8" stroke-dasharray="4 3" points="64.0,301.1 95.8,297.5 127.5,298.9 159.3,292.0 191.1,292.4 222.8,288.2 254.6,282.7 286.4,276.3 318.2,279.3 349.9,271.3 381.7,268.4 413.5,267.1 445.2,270.0 477.0,265.9 508.8,264.9 540.5,260.5 572.3,263.9 604.1,261.6 635.8,259.7 667.6,252.0 699.4,251.8 731.2,245.8 762.9,245.4 794.7,243.7 826.5,238.7 858.2,234.0 890.0,230.3"/>
+  <polyline fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="6 3" points="64.0,301.1 95.8,298.7 127.5,296.1 159.3,292.8 191.1,292.6 222.8,286.5 254.6,280.8 286.4,274.2 318.2,272.8 349.9,267.6 381.7,264.1 413.5,259.0 445.2,262.5 477.0,260.7 508.8,260.9 540.5,259.4 572.3,261.2 604.1,257.9 635.8,257.0 667.6,255.6 699.4,251.7 731.2,247.6 762.9,243.3 794.7,242.1 826.5,239.0 858.2,240.1 890.0,234.0"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="3" points="64.0,301.1 95.8,298.1 127.5,297.6 159.3,292.4 191.1,292.5 222.8,287.4 254.6,281.8 286.4,275.3 318.2,276.2 349.9,269.6 381.7,266.4 413.5,263.3 445.2,266.5 477.0,263.4 508.8,263.0 540.5,260.0 572.3,262.6 604.1,259.8 635.8,258.4 667.6,253.7 699.4,251.8 731.2,246.7 762.9,244.5 794.7,243.0 826.5,238.9 858.2,236.8 890.0,232.0"/>
+  <circle cx="890.0" cy="165.8" r="4.5" fill="#0f172a"/>
+  <circle cx="890.0" cy="232.0" r="4.5" fill="#dc2626"/>
+  <text x="882.0" y="155.8" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">Dubai All: 160.4</text>
+  <text x="882.0" y="250.0" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">Switzerland IMPI: 130.8</text>
+  <text x="64" y="20" font-size="12" font-weight="600" fill="#334155">Rebased Index (2020-Q1 = 100, local currency nominal: CHF vs. AED)</text>
+</svg>
+    <div class="legend">
+      <span><i class="dot" style="background:#dc2626"></i>Switzerland IMPI Total</span>
+      <span><i class="dot" style="background:#fca5a5"></i>Switzerland Condominiums (EGW)</span>
+      <span><i class="dot" style="background:#b91c1c"></i>Switzerland Single-Family Houses (EFH)</span>
+      <span><i class="dot" style="background:#0f172a"></i>Dubai RPPI General</span>
+      <span><i class="dot" style="background:#93c5fd"></i>Dubai Flats</span>
+      <span><i class="dot" style="background:#1d4ed8"></i>Dubai Villas</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 8px;font-size:1.15rem;">Methodological Transparency &amp; Caveats</h2>
+    <ul class="note">
+      <li><strong>No currency conversion applied:</strong> IMPI is measured in Swiss Francs (CHF) and Dubai DDSE RPPI in UAE Dirhams (AED, pegged to USD at 3.6725). Both series are nominal transaction-based residential price indices.</li>
+      <li><strong>Rebasing formula:</strong> Native official values are preserved alongside rebased values computed as <code>100 × Index(t) / Index(2020-Q1)</code> so both markets start at 100.00 in Q1 2020.</li>
+      <li><strong>Scope differences:</strong> BFS IMPI is a hedonic quality-adjusted transaction index covering mortgage-financed single-family houses (EFH) and condominiums (EGW) across 5 Swiss municipality types (base Q4 2019 = 100). Dubai DDSE RPPI (base 2024 = 100) covers DLD-registered residential flat and villa sales across Dubai.</li>
+      <li><strong>Downloads:</strong> <a href="./data/ch-dubai-quarterly-index.csv">CSV dataset</a> · <a href="./data/ch-dubai-quarterly-index.json">JSON dataset</a> · <a href="./chart-ch-dubai-index.svg">SVG chart</a></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin:0 0 10px;font-size:1.15rem;">Complete Quarterly Comparison Table (2020-Q1 – 2026-Q3)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Quarter</th>
+            <th>CH IMPI (Q4'19=100)</th>
+            <th>CH Total (Rebased)</th>
+            <th>CH Condos</th>
+            <th>CH Houses</th>
+            <th>Dubai RPPI (2024=100)</th>
+            <th>Dubai All (Rebased)</th>
+            <th>Dubai Flats</th>
+            <th>Dubai Villas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>2020-Q1</td><td>99.24</td><td><strong>100.00</strong></td><td>100.00</td><td>100.00</td><td>67.63</td><td><strong>100.00</strong></td><td>100.00</td><td>100.00</td></tr><tr><td>2020-Q2</td><td>100.60</td><td><strong>101.36</strong></td><td>101.61</td><td>101.10</td><td>66.97</td><td><strong>99.02</strong></td><td>99.31</td><td>98.20</td></tr><tr><td>2020-Q3</td><td>100.82</td><td><strong>101.58</strong></td><td>100.98</td><td>102.23</td><td>64.43</td><td><strong>95.27</strong></td><td>94.21</td><td>98.27</td></tr><tr><td>2020-Q4</td><td>103.13</td><td><strong>103.91</strong></td><td>104.09</td><td>103.72</td><td>65.15</td><td><strong>96.33</strong></td><td>94.55</td><td>101.41</td></tr><tr><td>2021-Q1</td><td>103.07</td><td><strong>103.86</strong></td><td>103.89</td><td>103.83</td><td>66.30</td><td><strong>98.03</strong></td><td>95.43</td><td>105.44</td></tr><tr><td>2021-Q2</td><td>105.34</td><td><strong>106.14</strong></td><td>105.78</td><td>106.55</td><td>67.64</td><td><strong>100.01</strong></td><td>95.13</td><td>113.90</td></tr><tr><td>2021-Q3</td><td>107.82</td><td><strong>108.64</strong></td><td>108.24</td><td>109.09</td><td>73.52</td><td><strong>108.71</strong></td><td>103.65</td><td>123.13</td></tr><tr><td>2021-Q4</td><td>110.67</td><td><strong>111.51</strong></td><td>111.06</td><td>112.02</td><td>75.45</td><td><strong>111.56</strong></td><td>105.22</td><td>129.62</td></tr><tr><td>2022-Q1</td><td>110.26</td><td><strong>111.10</strong></td><td>109.74</td><td>112.64</td><td>77.00</td><td><strong>113.85</strong></td><td>108.64</td><td>128.72</td></tr><tr><td>2022-Q2</td><td>113.22</td><td><strong>114.08</strong></td><td>113.32</td><td>114.94</td><td>78.82</td><td><strong>116.55</strong></td><td>110.57</td><td>133.53</td></tr><tr><td>2022-Q3</td><td>114.63</td><td><strong>115.50</strong></td><td>114.59</td><td>116.52</td><td>81.98</td><td><strong>121.22</strong></td><td>115.32</td><td>137.98</td></tr><tr><td>2022-Q4</td><td>115.99</td><td><strong>116.88</strong></td><td>115.17</td><td>118.80</td><td>84.71</td><td><strong>125.26</strong></td><td>119.96</td><td>140.35</td></tr><tr><td>2023-Q1</td><td>114.59</td><td><strong>115.46</strong></td><td>113.89</td><td>117.23</td><td>88.06</td><td><strong>130.21</strong></td><td>124.42</td><td>146.64</td></tr><tr><td>2023-Q2</td><td>115.93</td><td><strong>116.81</strong></td><td>115.73</td><td>118.03</td><td>90.35</td><td><strong>133.59</strong></td><td>126.35</td><td>154.17</td></tr><tr><td>2023-Q3</td><td>116.13</td><td><strong>117.01</strong></td><td>116.17</td><td>117.96</td><td>93.16</td><td><strong>137.75</strong></td><td>129.81</td><td>160.32</td></tr><tr><td>2023-Q4</td><td>117.44</td><td><strong>118.33</strong></td><td>118.10</td><td>118.61</td><td>93.27</td><td><strong>137.91</strong></td><td>128.61</td><td>164.38</td></tr><tr><td>2024-Q1</td><td>116.28</td><td><strong>117.17</strong></td><td>116.59</td><td>117.81</td><td>97.52</td><td><strong>144.20</strong></td><td>134.21</td><td>172.58</td></tr><tr><td>2024-Q2</td><td>117.52</td><td><strong>118.42</strong></td><td>117.65</td><td>119.26</td><td>98.07</td><td><strong>145.01</strong></td><td>134.99</td><td>173.21</td></tr><tr><td>2024-Q3</td><td>118.15</td><td><strong>119.05</strong></td><td>118.49</td><td>119.67</td><td>101.36</td><td><strong>149.87</strong></td><td>138.88</td><td>185.56</td></tr><tr><td>2024-Q4</td><td>120.22</td><td><strong>121.14</strong></td><td>121.92</td><td>120.30</td><td>103.05</td><td><strong>152.37</strong></td><td>141.06</td><td>189.78</td></tr><tr><td>2025-Q1</td><td>121.09</td><td><strong>122.01</strong></td><td>122.00</td><td>122.06</td><td>105.91</td><td><strong>156.60</strong></td><td>144.89</td><td>195.93</td></tr><tr><td>2025-Q2</td><td>123.35</td><td><strong>124.29</strong></td><td>124.69</td><td>123.88</td><td>107.39</td><td><strong>158.79</strong></td><td>146.28</td><td>204.98</td></tr><tr><td>2025-Q3</td><td>124.32</td><td><strong>125.27</strong></td><td>124.85</td><td>125.79</td><td>108.12</td><td><strong>159.87</strong></td><td>147.91</td><td>200.16</td></tr><tr><td>2025-Q4</td><td>124.96</td><td><strong>125.91</strong></td><td>125.59</td><td>126.32</td><td>110.51</td><td><strong>163.40</strong></td><td>150.05</td><td>215.76</td></tr><tr><td>2026-Q1</td><td>126.80</td><td><strong>127.77</strong></td><td>127.84</td><td>127.72</td><td>112.96</td><td><strong>167.03</strong></td><td>153.76</td><td>216.86</td></tr><tr><td>2026-Q2</td><td>127.70</td><td><strong>128.67</strong></td><td>129.92</td><td>127.22</td><td>109.50</td><td><strong>161.91</strong></td><td>148.76</td><td>212.93</td></tr><tr><td>2026-Q3</td><td>129.82</td><td><strong>130.81</strong></td><td>131.58</td><td>129.94</td><td>108.45</td><td><strong>160.36</strong></td><td>146.66</td><td>217.58</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Official Data Sources:</strong>
+    1) Swiss Federal Statistical Office (BFS / FSO), <em>Schweizerischer Wohnimmobilienpreisindex (IMPI)</em> — catalogued on <a href="https://opendata.swiss/en/dataset/schweizerischer-wohnimmobilienpreisindex-impi">opendata.swiss</a> (Table <em>Indexwerte, 1. Quartal 2017 – 3. Quartal 2026</em>, DAM asset <code>36929507</code>).
+    2) Dubai Data and Statistics Establishment (DDSE) Residential Property Price Index from DLD records, archived in <a href="https://github.com/taza-ae/dubai-official-indices">taza-ae/dubai-official-indices</a> and published at <a href="https://taza.ae/open-data/">https://taza.ae/open-data/</a>.
+    <br>Maintained by <a href="https://taza.ae/">Taza</a> (<a href="mailto:info@taza.ae">info@taza.ae</a>) · Source code &amp; data: <a href="https://github.com/taza-ae/ch-dubai-price-index">github.com/taza-ae/ch-dubai-price-index</a> · CC BY 4.0 / MIT.
+  </footer>
+</main>
+</body>
+</html>
