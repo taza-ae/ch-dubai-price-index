@@ -1,7 +1,7 @@
 {
   "title": "Home prices in Switzerland and Dubai: two official indices on one base",
   "upload_type": "dataset",
-  "description": "<p>The Swiss Residential Property Price Index (IMPI) of the Federal Statistical Office and the Residential Property Price Index of the Dubai Data and Statistics Establishment, quarter by quarter, as published and set to the same starting quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment.</p><p>Official figures: Swiss Federal Statistical Office (FSO), Dubai Data and Statistics Establishment. The publishers have not reviewed or endorsed this work. Periods are stated in the data files.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>The Swiss Residential Property Price Index (IMPI) of the Federal Statistical Office and the Residential Property Price Index of the Dubai Data and Statistics Establishment, quarter by quarter, as published and set to the same starting quarter. Nominal prices in local currency, no exchange-rate or inflation adjustment.</p><p>Official figures: Swiss Federal Statistical Office (FSO), Dubai Data and Statistics Establishment. The publishers have not reviewed or endorsed this work. Periods are stated in the data files.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "creators": [
     {
       "name": "Taza"

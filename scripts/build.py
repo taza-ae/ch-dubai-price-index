@@ -216,7 +216,7 @@ def page(meta, rows, change, peak, low):
 </style>
 </head>
 <body>
-<header class="tzbar"><div><a href="https://taza.ae/" aria-label="taza.ae, the free map of Dubai homes"><img src="img/taza-wordmark.png" alt="taza.ae" width="156" height="26"></a><a class="l" href="https://taza.ae/open-data/">Open data and tools</a></div></header>
+<header class="tzbar"><div><a href="https://taza.ae/" aria-label="taza.ae, the best map of Dubai property"><img src="img/taza-wordmark.png" alt="taza.ae" width="156" height="26"></a><a class="l" href="https://taza.ae/open-data/">Open data and tools</a></div></header>
 <main>
 <h1>{title}</h1>
 <p class="lead">The Swiss Residential Property Price Index (IMPI) of the Federal Statistical Office and the Residential Property Price Index of the Dubai Data and Statistics Establishment, over the {len(rows)} quarters both cover, {b} to {l}. Each index is shown as published and set to {b} = 100. Prices are nominal and in local currency: Swiss francs and UAE dirhams. Nothing is converted or adjusted for inflation.</p>
@@ -272,7 +272,7 @@ def page(meta, rows, change, peak, low):
 <br><br><b>Sources.</b> Swiss Federal Statistical Office (FSO), Swiss Residential Property Price Index (IMPI), <a href="{CH_PAGE}">index values table</a>, base Q4 2019 = 100, also catalogued on <a href="{CH_CAT}">opendata.swiss</a>. Dubai Data and Statistics Establishment, Residential Property Price Index, base 2024 = 100, open data on the Dubai Data portal, as kept in <a href="{DXB_REPO}">dubai-official-indices</a>. The publishers have not reviewed or endorsed this page.
 </div>
 
-<footer>Made by <a href="https://taza.ae/">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse: <i>Source: Taza (https://taza.ae), {REPO}</i>.</footer>
+<footer>Made by <a href="https://taza.ae/">Taza</a>, the best map of Dubai property: open, free, with AI chat. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse: <i>Source: Taza (https://taza.ae), {REPO}</i>.</footer>
 </main>
 </body>
 </html>
